@@ -390,9 +390,9 @@ public class MyProcessor extends AbstractProcessor {
 }
 ```
 ### 编译工程
-编译完成后，在processor模块生成processor.jar ，其中关键文件javax.annotation.processing.Processor也被自动添加到jar包中
-![](http://ohg2vhg1g.bkt.clouddn.com/public/16-12-2/95301563.jpg)
-在app模块的 build/generated/source/apt 下生成Activity源代码
+编译完成后，在processor模块生成processor.jar ，其中关键文件javax.annotation.processing.Processor也被自动添加到jar包中  
+![](http://ohg2vhg1g.bkt.clouddn.com/public/16-12-2/95301563.jpg)  
+在app模块的 build/generated/source/apt 下生成Activity源代码  
 ![](http://ohg2vhg1g.bkt.clouddn.com/public/16-12-2/12456984.jpg)
 MainActivity_代码内容：
 ```java
@@ -424,8 +424,9 @@ public class MainActivity_ extends MainActivity {
 </activity>
 <activity android:name=".SecondActivity_"/>
 ```
-运行效果
-![](http://ohg2vhg1g.bkt.clouddn.com/public/16-12-2/32361935.jpg)
+运行效果  
+![](http://ohg2vhg1g.bkt.clouddn.com/public/16-12-2/32361935.jpg)  
+
 至此，基础的注解功能已实现，如果想学习更多的注解，访问：
 [AndroidAnnotations](https://github.com/androidannotations/androidannotations/wiki/AvailableAnnotations "AvailableAnnotations")
 
