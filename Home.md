@@ -393,7 +393,8 @@ public class MyProcessor extends AbstractProcessor {
 编译完成后，在processor模块生成processor.jar ，其中关键文件javax.annotation.processing.Processor也被自动添加到jar包中  
 ![](http://ohg2vhg1g.bkt.clouddn.com/public/16-12-2/95301563.jpg)  
 在app模块的 build/generated/source/apt 下生成Activity源代码  
-![](http://ohg2vhg1g.bkt.clouddn.com/public/16-12-2/12456984.jpg)
+![](http://ohg2vhg1g.bkt.clouddn.com/public/16-12-2/12456984.jpg)  
+
 MainActivity_代码内容：
 ```java
 // MainActivity_.java
